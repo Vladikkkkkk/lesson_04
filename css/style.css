@@ -1,0 +1,78 @@
+@import url(reset.css);
+
+/* Локальне підключення шрифтів */
+@import url(fonts.css);
+
+body {
+    font-family: 'Montserrat', 'Arial', sans-serif;
+}
+
+.header ul li a {
+    font-size: 17px;
+    color: rgb(51, 51, 247);
+    text-decoration: underline;
+}
+
+.introduction-block h1 {
+    font-family: 'Lora', serif;
+    font-size: 35px;
+    color: #ba936f;
+    letter-spacing: 1.5px;
+    font-weight: 500;
+    line-height: 1.25;
+    text-transform: uppercase;
+    text-align: center;
+    text-shadow: 1px 1px 1px #000;
+}
+
+.introduction-block p {
+    font-size: 15px;
+    font-style: italic;
+    line-height: 1.50;
+    text-align: center;
+}
+
+.introduction-block p > .praysire-text {
+    font-family: "Praysire", serif;
+}
+
+.article-part h2 {
+    font-family: "Lora", serif;
+    font-size: 25px;
+    font-weight: 400;
+    line-height: 1.5;
+    text-transform: capitalize;
+}
+
+.article-part > p {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 17px;
+    word-spacing: 5px;
+    color: #343434;
+    text-align: justify;
+}
+
+.article-part > p span {
+    color: blue;
+    font-weight: 500;
+    text-decoration: underline;
+    text-decoration-style: wavy;
+    text-decoration-color: rgb(218, 218, 0);
+}
+
+.article-part h3 {
+    font-family: "Lora", serif;
+    font-size: 19px;
+    font-weight: 500;
+    font-style: oblique;
+    text-transform: uppercase;
+    line-height: 1.7;
+    letter-spacing: 1.9px;
+}
+
+.footer .copyright {
+    font-family: "Praysire", serif;
+    color: #ba936f;
+    font-style: italic;
+}
